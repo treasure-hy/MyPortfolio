@@ -1,0 +1,92 @@
+body {
+  font-family: Roboto, sans-serif;
+  background-color: rgb();
+}
+.navbar {
+  display: flex;
+  padding: 15px 0;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  width: 120px;
+  height: 90px;
+}
+
+ul li {
+  list-style: none;
+  display: inline-block;
+  padding: 10px 16px;
+}
+ul li a {
+  width: 90px;
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  color: darkslategray;
+  margin-top: -3%;
+}
+ul li a:hover {
+  color: rgb(230, 104, 59);
+}
+.name span {
+  font-size: 30px;
+}
+.info {
+  margin-left: 4%;
+  margin-top: 3%;
+}
+.info h1 {
+  font-size: 30px;
+  color: rgb(36, 32, 30);
+}
+.info h3 {
+  font-size: 20px;
+  letter-spacing: 1px;
+  line-height: 24px;
+}
+.info span {
+  color: rgb(230, 104, 59);
+}
+.info a {
+  text-decoration: none;
+  color: white;
+  background: rgb(36, 32, 30);
+  margin: 26px 0;
+  padding: 10px 18px;
+  border-radius: 10px;
+  display: inline-block;
+  transition: 0.4s ease;
+}
+.info a:hover {
+  background: rgb(59, 174, 209);
+}
+.image {
+  width: 20%;
+  height: 40%;
+  position: absolute;
+  right: 100px;
+  bottom: 0;
+}
+.image img {
+  position: absolute;
+  height: 140%;
+  left: 40%;
+  transform: translate(-55%);
+  bottom: 0;
+  transition: left 2s ease;
+}
+.image:hover .girl {
+  left: 55%;
+}
+.icons {
+  position: absolute;
+  left: 50px;
+}
+.icons i {
+  justify-content: space-between;
+}
+.icons i:hover {
+  background-color: white;
+}
